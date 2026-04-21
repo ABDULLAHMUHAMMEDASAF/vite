@@ -1,4 +1,21 @@
+import Header from "./components/Header.jsx";
+import Main from "./components/Main.jsx";
+import Footer from "./components/Footer.jsx";
+
 function App() {
-  return <h1>Merhaba React</h1>;
+  const name = "ABDULLAHMUHAMMEDASAF";
+  const lastName = "EMRE";
+  return (
+    <>
+      <div style={{ backgroundColor: "tomato" }}>
+        <h4>
+          Merhaba {name} {lastName}
+        </h4>
+      </div>
+      <Header />
+      <Main />
+      <Footer />
+    </>
+  );
 }
 export default App;
